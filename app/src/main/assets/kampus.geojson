@@ -1,0 +1,50 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [106.8676, -6.170309] },
+      "properties": { "title": "kantin kampus" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [106.867733, -6.170219] },
+      "properties": { "title": "parkiran kampus" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [106.86797, -6.170239] },
+      "properties": { "title": "masjid kampus" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [106.867919, -6.170411] },
+      "properties": { "title": "gedung A" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [106.86803, -6.170415] },
+      "properties": { "title": "gedung B" }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [106.86765, -6.170203],
+          [106.8676, -6.170309],
+          [106.867734, -6.170219],
+          [106.867968, -6.170239],
+          [106.868031, -6.170415],
+          [106.867919, -6.170413]
+        ]
+      },
+      "properties": { "title": "rute kampus" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [107.0210178, -6.236517] },
+      "properties": { "title": "lokasi rumah" }
+    }
+  ]
+}
